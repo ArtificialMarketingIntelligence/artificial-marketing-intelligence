@@ -155,7 +155,7 @@ document.querySelectorAll('.choose-plan').forEach(btn=>btn.addEventListener('cli
  $('#checkoutMessage').innerHTML='<b>Selected: '+btn.dataset.plan+' · '+selectedBilling+'</b> This is not a live checkout. Next, create this product and recurring price in Stripe, then make your server create a Checkout Session and redirect the customer to Stripe.';
  $('#checkoutMessage').scrollIntoView({behavior:'smooth',block:'center'});
 }));
-const SUPABASE_URL = 'https://yfvanmxdeikbovwfzocn.supabase.co/rest/v1/';
+const SUPABASE_URL = 'https://yfvanmxdeikbovwfzocn.supabase.co';
 const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_ijDc5dSVoFq_wUFAMZhv-w_KlsP1R9v';
 
 const supabaseClient = window.supabase.createClient(
